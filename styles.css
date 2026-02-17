@@ -1,0 +1,184 @@
+@font-face{
+    font-family:Karma;
+    src: url('/fonts/Karma-Regular.tff')format('truetype'),
+        url('/fonts/Karma-Bold.tff')format('truetype'),
+        url('/fonts/Karma-Light.tff')format('truetype'),
+        url('/fonts/Karma-Medium.tff')format('truetype'),
+        url('/fonts/Karma-SemiBold.tff')format('truetype')
+}
+
+body{
+    font-family:'Courier New', Courier, monospace;
+}
+header{
+    margin: 30px;
+}
+.color_container{
+    border: 1px solid gray;
+    width:1000px;
+    height:500px;
+    margin: 0 auto;
+    
+}
+.color_container h2{
+    margin:20px;
+}
+.color_container .different_colors{
+    display:grid;
+    width:800px;
+    height: 500px;
+    margin:0 auto;
+    grid-template-rows: repeat(2,200px) ;
+    grid-template-columns: repeat(3,250px);
+    grid-gap: 20px;
+
+}
+.color1{
+    background-color: black;
+}
+.color1 .text{
+    text-align: center;
+    margin-top: 75px;
+    color:white;
+    line-height:1.6;
+}
+.color2{
+    background-color: white;
+    border:1px solid black;
+}
+.color2 .text{
+    text-align: center;
+    margin-top: 75px;
+    color:black;
+    line-height:1.6;
+}
+.color3{
+    background-color:rgb(128, 255, 229);
+}
+.color3 .text{
+    text-align: center;
+    margin-top: 75px;
+    line-height: 1.6;
+}
+.color4{
+    background-color:rgb(255, 209, 26);
+}
+.color4 .text{
+    text-align: center;
+    margin-top: 75px;
+    line-height: 1.6;
+}
+.color5{
+    background-color:rgb(105,105,105);
+}
+.color5 .text{
+    text-align: center;
+    margin-top: 75px;
+    line-height: 1.6;
+}
+.font-container{
+    border: 1px solid gray;
+    width:1000px;
+    height:500px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.font-container .subtitle{
+    margin: 20px;
+}
+
+.font-choices{
+    display:flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top:75px;
+}
+.kalam h2{
+    text-align:center;
+}
+.kalam{
+    font-family: Kalam;
+    margin-left: 20px;
+    line-height: 1.6;
+}
+.kalam .light{
+    font-weight: 300;
+}
+.kalam .regular{
+    font-weight: 400;
+}
+.kalam .bold{
+    font-weight: 700;
+}
+.karma{
+    font-family: Karma;
+    margin-left:20px;
+    line-height: 1.6;
+}
+.karma h2{
+    text-align:center;
+}
+.karma .light{
+    font-weight:400;
+}
+.karma .regular{
+    font-weight:500;
+}
+.karma .bold{
+    font-weight:700;
+}
+.mukta{
+    font-family:Mukta;
+    margin-top:20px;
+    line-height: 1.6;
+}
+.mukta h2{
+    text-align:center;
+}
+.mukta .light{
+    font-weight:300;
+}
+.mukta .regular{
+    font-weight:500;
+}
+.mukta .bold{
+    font-weight:700;
+}
+.text_styles_container{
+    border: 1px solid gray;
+    width:1000px;
+    height:500px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+.text_styles_container .subtitle{
+    margin: 20px;
+}
+.heading_section{
+    margin-left:20px;
+    line-height:1.6;
+}
+.list{
+    margin-left: 35px;
+}
+.main_heading{
+    font-family:Kalam;
+    font-size: 30px;
+    font-weight: 700;
+}
+.subheading_section{
+    margin-top:20px;
+    margin-left:20px;
+    line-height:1.6;
+}
+.paragraph_section{
+    margin-top:20px;
+    margin-left:20px;
+    line-height:1.6;
+}
+.paragraph{
+    font-family:Mukta;
+    font-size:18px;
+    font-weight:300;
+}
